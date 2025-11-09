@@ -1,0 +1,44 @@
+* {
+   padding: 0;
+    margin: 0; 
+}
+
+body {
+    
+}
+
+.d1 {
+    background-color: rgb(69, 161, 241);
+    text-align: center;
+    height: 150px;
+}
+
+h1 {
+    color: black;
+    padding-top: 40px;
+}
+
+p {
+    color: black;
+    padding-top: 20px;
+}
+
+.d2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: pink;
+    height: 300px;
+} 
+
+.h21 {
+    height: 200px;
+    width: 350px;
+    background-color: yellow;
+}
+
+.h22 {
+   height: 200px;
+    width: 350px;
+    background-color: green; 
+}
